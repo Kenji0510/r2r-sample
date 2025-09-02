@@ -6,3 +6,4 @@ edition = "2024"
 [dependencies]
 r2r = "0.9.5"
 futures = "0.3.30"
+async-std = "1.12"
